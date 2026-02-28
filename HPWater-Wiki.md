@@ -3,12 +3,12 @@
 
 <div align="center">
 <br>
-<b>🎬 点击图片观看 HPWater 实机演示视频</b>
+<b>🎬 点击图片观看 HPWater BSDF演示视频</b>
 </div>
 
 <div align="center">
 <a href="https://www.bilibili.com/video/BV1QTAYzqEGx/">
-  <img width="600" alt="image" src="https://github.com/user-attachments/assets/e80ecb40-fbf4-4969-9a4a-8bd415b6be13" alt="点击观看 Bilibili 演示视频"/>
+  <img width="600"  alt="image" src="https://github.com/user-attachments/assets/f8884efa-3174-42ce-ae3f-e2670056bb2b" alt="点击观看 Bilibili 演示视频"/>
 </a>
 </div>
 
