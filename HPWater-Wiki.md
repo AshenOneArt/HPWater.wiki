@@ -1,5 +1,20 @@
-Welcome to the HPWater wiki!
+
 # HPWater BSDF - 稍微基于物理的水体散射模型
+
+<div align="center">
+<br>
+<b>🎬 点击图片观看 HPWater 实机演示视频</b>
+</div>
+
+<div align="center">
+<a href="https://www.bilibili.com/video/BV1QTAYzqEGx/">
+  <img width="600" alt="image" src="https://github.com/user-attachments/assets/e80ecb40-fbf4-4969-9a4a-8bd415b6be13" alt="点击观看 Bilibili 演示视频"/>
+</a>
+</div>
+
+<br>
+<br>
+
 
 > 实时水体渲染 BSDF 模型，支持体积散射、薄层 SSS 和背光透射。
 直射光5°恒定厚度
