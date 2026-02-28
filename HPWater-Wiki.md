@@ -4,12 +4,16 @@ Welcome to the HPWater wiki!
 > 实时水体渲染 BSDF 模型，支持体积散射、薄层 SSS 和背光透射。
 直射光5°恒定厚度
 <img width="1440"  alt="image" src="https://github.com/user-attachments/assets/0c81ce98-0cd3-4eff-ab6c-d62ab572d2f3" />
+
 直射光15°恒定厚度
 <img width="1440"  alt="image" src="https://github.com/user-attachments/assets/c0c962fc-9b46-4405-b75a-62c7927d5c4d" />
+
 直射光30°恒定厚度
 <img width="1440"  alt="image" src="https://github.com/user-attachments/assets/dd4f534f-108c-4dcb-9606-89f79baeca37" />
+
 第一张(厚度近似)  后三张（不同直射光角度）
 <img width="1440"  alt="image" src="https://github.com/user-attachments/assets/26639838-7f3c-4715-a79c-b18972824cb8" />
+
 不同光向下的厚度近似模拟
 <img width="1440"  alt="image" src="https://github.com/user-attachments/assets/4b802002-37f5-4bc5-b018-3a247948f276" />
 
