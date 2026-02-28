@@ -17,6 +17,7 @@
 
 
 > 实时水体渲染 BSDF 模型，支持体积散射、薄层 SSS 和背光透射。
+
 直射光5°恒定厚度
 <img width="1440"  alt="image" src="https://github.com/user-attachments/assets/0c81ce98-0cd3-4eff-ab6c-d62ab572d2f3" />
 
