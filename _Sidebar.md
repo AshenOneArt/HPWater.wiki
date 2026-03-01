@@ -1,7 +1,7 @@
 ### 🌊 HPWater 文档
 
 * **项目概览**
-  * [[Home|[项目主页](https://github.com/AshenOneArt/HPWater)]]
+  * [[Home|[项目主页](https://github.com/AshenOneArt/HPWater/wiki)]]
 
 * **核心渲染原理**
   * [[HPWater-BSDF|[BSDF 散射光照模型](https://github.com/AshenOneArt/HPWater/wiki/HPWater%20BSDF%20Wiki)]]
