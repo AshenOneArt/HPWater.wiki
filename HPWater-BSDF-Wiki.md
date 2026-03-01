@@ -88,9 +88,9 @@ $$diffT = G_{sss} \cdot S_{sss} + G_{backlit} \cdot T_{backlit} \cdot P_{backlit
 | `shadowValue` | float | 阴影值（可选） |
 
 **派生量：**
-- 消光系数：$\mu_t = \mu_a + \mu_s$（absorptionColor + scatterColor）
-- 散射反照率：$\omega = \mu_s / \mu_t$（决定吸收/散射比例）
-- 光学深度：$\tau = \mu_t \cdot d$（决定介质的"不透明度"）
+- 消光系数： $\mu_t = \mu_a + \mu_s$ （absorptionColor + scatterColor）
+- 散射反照率： $\omega = \mu_s / \mu_t$ （决定吸收/散射比例）
+- 光学深度： $\tau = \mu_t \cdot d$ （决定介质的"不透明度"）
 
 ---
 
