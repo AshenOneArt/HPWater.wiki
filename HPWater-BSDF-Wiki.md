@@ -358,11 +358,11 @@ $$L_{scatter} \approx \sum_{i=0}^{N-1} S(x_i) \cdot T_i \cdot \Delta x_i$$
 
 近处对视觉贡献大（细节可见），远处贡献小（被衰减）。用指数步进可以在采样数相同时获得更好的精度。
 
-设 $t \in [0, 1]$ 是归一化采样索引（$t = i/N$），$k = \ln(\text{EXP\_FACTOR})$：
+设 $t \in [0, 1]$ 是归一化采样索引（ $t = i/N$ ）， $k = \ln(\text{EXP\\_FACTOR})$ ：
 
 $$d(t) = \frac{e^{k \cdot t} - 1}{e^k - 1}$$
 
-当 $t=0$ 时 $d=0$，当 $t=1$ 时 $d=1$。步长为导数：
+当 $t=0$ 时 $d=0$ ，当 $t=1$ 时 $d=1$ 。步长为导数：
 
 $$\Delta d = \frac{dd}{dt} \cdot \Delta t = \frac{k \cdot e^{k \cdot t}}{e^k - 1} \cdot \frac{1}{N}$$
 
